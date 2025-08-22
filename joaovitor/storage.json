@@ -1,5 +1,7 @@
- {
-    "name": "",
-    "cor": "verde",
-    "tamanho":  "grande"
- }
+[
+  {},
+  {
+    "nome": "joao",
+    "tentativas": 5
+  }
+]
