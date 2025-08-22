@@ -1,0 +1,7 @@
+POST  http://localhost:3000/save
+Content-Type: application/json
+
+{
+    "nome": "joao",
+    "tentativas": 5
+}
